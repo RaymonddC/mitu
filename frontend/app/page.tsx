@@ -94,7 +94,7 @@ export default function Home() {
             </h1>
 
             <p className="text-xl md:text-2xl text-gray-300 mb-12 max-w-3xl mx-auto">
-              Execute instant, automated salary payments with AI-powered safety checks.
+              A hackathon demo of salary payments in the MNEE stablecoin, with AI safety checks.
               Built on Ethereum with USD-backed MNEE stablecoin.
             </p>
 
@@ -105,7 +105,7 @@ export default function Home() {
               <div className="flex items-center gap-8 text-sm text-gray-400">
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="h-4 w-4 text-green-400" />
-                  <span>Instant Transfers</span>
+                  <span>Batch Transfers</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="h-4 w-4 text-green-400" />
@@ -132,12 +132,12 @@ export default function Home() {
                 <div className="text-gray-400">MNEE = 1 USD</div>
               </div>
               <div className="bg-white/10 backdrop-blur-2xl border border-white/20 rounded-xl p-6 text-center hover:bg-white/15 hover:scale-105 transition-all duration-300">
-                <div className="text-4xl font-bold text-white mb-2">&lt;1s</div>
-                <div className="text-gray-400">Transaction Time</div>
+                <div className="text-4xl font-bold text-white mb-2">Demo</div>
+                <div className="text-gray-400">Not for real money</div>
               </div>
               <div className="bg-white/10 backdrop-blur-2xl border border-white/20 rounded-xl p-6 text-center hover:bg-white/15 hover:scale-105 transition-all duration-300">
-                <div className="text-4xl font-bold text-white mb-2">24/7</div>
-                <div className="text-gray-400">Automated Monitoring</div>
+                <div className="text-4xl font-bold text-white mb-2">AI</div>
+                <div className="text-gray-400">Safety Checks</div>
               </div>
             </div>
           </div>
@@ -154,7 +154,7 @@ export default function Home() {
                 Why Choose MNEE Payroll?
               </h2>
               <p className="text-xl text-gray-400">
-                The most advanced autonomous payroll system on Ethereum
+                A payroll prototype on Ethereum
               </p>
             </div>
 
@@ -164,11 +164,11 @@ export default function Home() {
                   <div className="h-12 w-12 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center mb-4">
                     <Zap className="h-6 w-6 text-white" />
                   </div>
-                  <CardTitle className="text-white text-lg">Instant Settlement</CardTitle>
+                  <CardTitle className="text-white text-lg">Batch Payments</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <CardDescription className="text-gray-400">
-                    Execute payroll in seconds with MNEE stablecoin on Ethereum. No delays, no intermediaries.
+                    Pay several people in one go with the MNEE stablecoin on Ethereum.
                   </CardDescription>
                 </CardContent>
               </Card>
@@ -192,11 +192,11 @@ export default function Home() {
                   <div className="h-12 w-12 bg-gradient-to-br from-blue-500 to-indigo-500 rounded-lg flex items-center justify-center mb-4">
                     <Clock className="h-6 w-6 text-white" />
                   </div>
-                  <CardTitle className="text-white text-lg">Set & Forget</CardTitle>
+                  <CardTitle className="text-white text-lg">Scheduling (planned)</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <CardDescription className="text-gray-400">
-                    Schedule once and let autonomous agents handle everything. No manual intervention needed.
+                    Automatic scheduled payments are planned. Today a person starts each payment.
                   </CardDescription>
                 </CardContent>
               </Card>
@@ -285,7 +285,7 @@ export default function Home() {
                       Run Payroll
                     </h3>
                     <p className="text-gray-300">
-                      Execute instant payments with one click. All transfers complete in under a second.
+                      Start the payments with one click and confirm them in your wallet.
                     </p>
                   </div>
                 </div>
