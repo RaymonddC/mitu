@@ -28,7 +28,7 @@
 
 ## 🎯 Overview
 
-The **MNEE Autonomous Payroll Agent** is a production-ready MVP that automates employee salary payments using **Ethereum blockchain** and the **MNEE ERC-20 stablecoin**.
+The **MNEE Autonomous Payroll Agent** is a hackathon prototype that automates employee salary payments using **Ethereum blockchain** and the **MNEE ERC-20 stablecoin**.
 
 ### What it does:
 

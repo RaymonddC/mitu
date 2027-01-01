@@ -21,11 +21,14 @@ export default function RootLayout({
     <html lang="en">
       <body className={inter.className}>
         <Providers>
-          <div className="min-h-screen">
+          <div className="min-h-screen pb-16">
             <Navigation />
             <main>
               {children}
             </main>
+          </div>
+          <div role="note" className="fixed bottom-0 inset-x-0 z-50 bg-amber-300 px-4 py-2 text-center text-sm font-medium text-black">
+            Hackathon demo, not a real payroll service. Do not connect a wallet that holds real money, and do not send real funds.
           </div>
           <Toaster />
         </Providers>
